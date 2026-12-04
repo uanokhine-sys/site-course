@@ -448,3 +448,28 @@
         font-size: 24px;
     }
 }
+
+/* ЭФФЕКТЫ ПРИ НАВЕДЕНИИ */
+
+.nav-links a,
+.join,
+.course-title,
+.course-name,
+.footer-row img {
+    transition: all 0.3s ease;
+}
+.nav-links a:hover {
+    color: #ffffff;
+}
+.join:hover {
+    background-color: #E5AB02;
+}
+.course-card:hover .course-title {
+    color: #FEBE02;
+}
+.footer-row:hover .course-name {
+    color: #FEBE02;
+}
+.footer-row:hover img {
+    transform: translateX(6px);
+}
